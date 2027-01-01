@@ -7,6 +7,9 @@ print(f"{a} * {b} = {a * b}")
 print(f"{a} / {b} = {a / b}")
 print(f"{a} % {b} = {a % b}")
 
+print(f"{a} ** {b} = {a ** b}")
+print(f"{a} // {b} = {a // b}")
+
 print(f"{a} + {b} = {a + b}")   
 
 print("This is a simple addition program.")
