@@ -1,7 +1,8 @@
 # Add two numbers entered by the user
 a = float(input("First number: "))
 b = float(input("Second number: "))
-print(f"{a} + {b} = {a + b}")  
-print(f"{a} - {b} = {a - b}")
-print(f"{a} * {b} = {a * b}")
-print(f"{a} / {b} = {a / b}")
+# changess fadnsflhsdklf dsfsdjflsdjfksdb fsdkfj
+#jdsfhdsflkdsf dsfjsdlfh
+#changes into new feature 
+
+print(f"{a} + {b} = {a + b}")   
