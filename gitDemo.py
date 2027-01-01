@@ -14,3 +14,6 @@ print(f"{a} + {b} = {a + b}")
 
 print("This is a simple addition program.")
 print("Thank you for using the program!")
+
+print("This is a simple addition program.")
+print("Thank you for using the program!")
